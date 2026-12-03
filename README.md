@@ -6,7 +6,7 @@ Free checker for Japan's tax-free shopping change on **2026-11-01**: visitors pa
 - Checker (GitHub Pages): https://akiba-labs.github.io/japan-tax-free-refund/
 - API: `GET /api/refund`, `POST /api/refund`, `GET /api/rules`
 - Agent docs: `/llms.txt`, `/openapi.json`, `/.well-known/ai-plugin.json`
-- MCP tool: `japan_tax_free_refund_check` on https://free-agent-tools.vercel.app/mcp
+- MCP tool: `japan_tax_free_refund_check`. Agent API: coming back soon
 
 **Educational estimate, not tax advice.** Rules can change. The shop, its refund operator, and Japan Customs decide. Operators may deduct a handling fee.
 

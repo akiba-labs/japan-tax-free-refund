@@ -67,7 +67,7 @@ const faq: FaqItem[] = [
     q: "Is there a free Japan tax-free refund calculator with an API for AI agents?",
     a: isGithubPages
       ? API_PAUSED_NOTE
-      : `Yes. This page is free with no login. Agents can call GET ${PUBLIC_URL}/api/refund?amount=16500&rate=10&purchaseDate=2026-11-12&departureDate=2026-11-20 or POST a JSON body with multiple receipts. OpenAPI: ${PUBLIC_URL}/openapi.json. Also available as the japan_tax_free_refund_check tool on https://free-agent-tools.vercel.app/mcp.`,
+      : `Yes. This page is free with no login. Agents can call GET ${PUBLIC_URL}/api/refund?amount=16500&rate=10&purchaseDate=2026-11-12&departureDate=2026-11-20 or POST a JSON body with multiple receipts. OpenAPI: ${PUBLIC_URL}/openapi.json. Also available as the japan_tax_free_refund_check tool. Agent API: coming back soon.`,
   },
   {
     q: "Where are the official Japan tax-free refund rules?",
@@ -162,11 +162,7 @@ export default function HomePage() {
             {" "}or POST a list of receipts. Also{" "}
             <a className="underline underline-offset-2 hover:text-foreground" href="/api/rules">/api/rules</a>,{" "}
             <a className="underline underline-offset-2 hover:text-foreground" href="/openapi.json">/openapi.json</a>,{" "}
-            <a className="underline underline-offset-2 hover:text-foreground" href="/llms.txt">/llms.txt</a>, and the MCP tool on{" "}
-            <a className="underline underline-offset-2 hover:text-foreground" href="https://free-agent-tools.vercel.app/" target="_blank" rel="noopener noreferrer">
-              free-agent-tools
-            </a>
-            .
+            <a className="underline underline-offset-2 hover:text-foreground" href="/llms.txt">/llms.txt</a>. Agent API: coming back soon.
           </p>
         )}
       </section>
